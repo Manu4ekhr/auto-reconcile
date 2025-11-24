@@ -1,0 +1,31 @@
+sftp:
+  host: "80.73.240.24"
+  port: 22
+  user: "brt"
+  password: "janzQUQW99##"
+  private_key_path: ""
+  dirs:
+    agent_in:  "agent/inputs"
+    vendor_in: "vendor/inputs"
+    agent_out: "agent/outputs"
+    vendor_out: "vendor/outputs"
+
+scheduler:
+  send_time:  "15:40"
+  poll_every: "1m"
+
+telegram:
+  token:   "AAGXJJqLfctrxkt6sjn1TrA3D8d0d0D0ByI"
+  chat_id: 8174078854
+
+db:
+  dsn: "postgres://postgres:159753qdm@localhost:5432/autorec?sslmode=disable"
+
+brtpay:
+  base_url: "http://172.16.30.45:8000"
+  partner_id: 13
+
+dbtpay:
+  base_url: "http://172.16.30.28:92"
+  partner_id: 1
+
